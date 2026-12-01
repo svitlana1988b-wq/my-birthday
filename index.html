@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Birthday Club</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="snow.css">
+    
+</head>
+
+<script src="device.js"></script>
+
+<body data-device="laptop">
+
+    <main class="welcome-card">
+
+        <!-- LEFT SIDE DECORATION -->
+<div class="side-decor left-side-decor">
+    <span>୨୧</span>
+    <span>⋆｡˚</span>
+    <span>✧</span>
+    <span>₊˚⊹☆</span>
+    <span>｡･:*˚</span>
+</div>
+
+<!-- RIGHT SIDE DECORATION -->
+<div class="side-decor right-side-decor">
+    <span>˚ ༘ ⋆｡˚</span>
+    <span>✦</span>
+    <span>୨୧</span>
+    <span>⊹☆</span>
+    <span>✧･ﾟ: *</span>
+</div>
+
+        <!-- DECORATIVE BOWS -->
+
+<img
+    src="images/side-bow.png"
+    alt="Side Bow"
+    class="decorative-bow bow-top-left"
+>
+
+<img
+    src="images/bow.png"
+    alt="Bottom Left Bow"
+    class="decorative-bow bow-bottom-left"
+>
+
+<img
+    src="images/left-bow.png"
+    alt="Bottom Right Bow"
+    class="decorative-bow bow-bottom-right"
+>
+
+<img
+    src="images/kitty-bow.png"
+    alt="Kitty Bow"
+    class="decorative-bow bow-top-center"
+>
+
+        <!-- BRAND -->
+
+        <header class="brand">
+            <h1>The Birthday Club</h1>
+            <p class="small-title">
+                ♡ A LITTLE WORLD MADE FOR YOU ♡
+            </p>
+        </header>
+
+        <!-- DEVICE SELECTION -->
+
+        <section class="device-section">
+            <p class="device-heading">Choose your device</p>
+
+            <div class="device-options">
+
+                <button class="device-button" data-choice="phone">
+                    <span>▯</span>
+                    Phone
+                </button>
+
+                <button class="device-button" data-choice="tablet">
+                    <span>▭</span>
+                    Tablet
+                </button>
+
+                <button class="device-button active" data-choice="laptop">
+                    <span>▱</span>
+                    Laptop
+                </button>
+
+            </div>
+        </section>
+
+        <!-- WELCOME CONTENT -->
+
+        <section class="welcome-content">
+
+            <div class="kitty-container">
+
+                <img
+                    src="images/hello-kitty.png"
+                    alt="Hello Kitty"
+                    class="hello-kitty"
+                >
+             <button class="menu-icon" 
+             aria-label="Menu">☰</button>
+
+            </div>
+
+            <div class="welcome-text">
+
+                <h2>You're invited!</h2>
+
+                <p class="description">
+                    A special celebration<br>
+                    is waiting for you ♡
+                </p>
+
+                <button class="enter-button" onclick="enterClub()">
+                    ENTER THE CLUB ♡
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+
+        <p class="footer-text">Made with love ♡</p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+<script src="snow.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1312 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background: #f8dce5;
+    font-family: 'Cormorant Garamond', serif;
+    color: #8d405b;
+}
+
+.welcome-card {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    min-height: 680px;
+    padding: 45px 65px 30px;
+    overflow: hidden;
+    text-align: center;
+    background: #fff9f5;
+    border: 2px solid #f4c5d2;
+    border-radius: 28px;
+    box-shadow: 0 15px 40px rgba(158, 83, 111, 0.15);
+}
+
+.top-decoration {
+    display: flex;
+    justify-content: space-between;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.brand h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 58px;
+    font-style: italic;
+    font-weight: 500;
+    color: #a34f70;
+}
+
+.small-title {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #a65c76;
+    margin-top: 8px;
+}
+
+.menu-icon {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 40px;
+    height: 40px;
+    background: #fce9ee;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.device-section {
+    margin: 30px auto 15px;
+}
+
+.device-heading {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.device-options {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.device-button {
+    padding: 10px 22px;
+    border: 1px solid #edc3d0;
+    border-radius: 30px;
+    background: #fff;
+    color: #9d5872;
+    font-family: inherit;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.device-button span {
+    margin-right: 6px;
+}
+
+.device-button.active {
+    background: #e994ad;
+    color: white;
+    border-color: #e994ad;
+}
+
+.welcome-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 65px;
+    margin: 35px auto;
+}
+
+.kitty-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45%;
+    min-height: 280px;
+}
+
+.kitty-placeholder {
+    position: relative;
+    width: 230px;
+    height: 230px;
+    display: grid;
+    place-items: center;
+    background: #fce5eb;
+    border: 2px solid #edb6c7;
+    border-radius: 50%;
+    font-size: 100px;
+}
+
+.kitty-placeholder span {
+    position: absolute;
+    top: 15px;
+    right: 10px;
+    color: #d97898;
+    font-size: 35px;
+}
+
+.welcome-text {
+    width: 45%;
+}
+
+.welcome-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 45px;
+    color: #d47e9b;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 23px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.enter-button {
+    width: 100%;
+    max-width: 300px;
+    padding: 17px 20px;
+    border: none;
+    border-radius: 40px;
+    background: #e994ad;
+    color: white;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.enter-button:hover {
+    background: #d97898;
+    transform: translateY(-3px);
+}
+
+.footer-text {
+    margin-top: 25px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.bottom-bows {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 28px;
+}
+
+/* TABLET */
+
+body[data-device="tablet"] .welcome-card {
+    max-width: 760px;
+    padding: 35px;
+}
+
+body[data-device="tablet"] .brand h1 {
+    font-size: 48px;
+}
+
+body[data-device="tablet"] .welcome-content {
+    gap: 25px;
+}
+
+/* PHONE */
+
+body[data-device="phone"] .welcome-card {
+    max-width: 430px;
+    min-height: 0;
+    padding: 35px 22px 25px;
+}
+
+body[data-device="phone"] .brand h1 {
+    font-size: 36px;
+}
+
+body[data-device="phone"] .small-title {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+body[data-device="phone"] .welcome-content {
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px auto;
+}
+
+body[data-device="phone"] .kitty-container {
+    width: 100%;
+    min-height: 190px;
+}
+
+body[data-device="phone"] .kitty-placeholder {
+    width: 155px;
+    height: 155px;
+    font-size: 75px;
+}
+
+body[data-device="phone"] .welcome-text {
+    width: 100%;
+}
+
+body[data-device="phone"] .welcome-text h2 {
+    font-size: 34px;
+}
+
+body[data-device="phone"] .description {
+    font-size: 20px;
+}
+
+body[data-device="phone"] .device-button {
+    padding: 9px 13px;
+    font-size: 16px;
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .welcome-card {
+        padding: 30px 20px;
+    }
+
+    .brand h1 {
+        font-size: 36px;
+    }
+
+    .welcome-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .kitty-container,
+    .welcome-text {
+        width: 100%;
+    }
+
+    .device-options {
+        gap: 6px;
+    }
+}
+.hello-kitty {
+    width: 220px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ===== DECORATIVE BOWS ===== */
+
+.welcome-card {
+    position: relative;
+    overflow: visible;
+}
+
+.decorative-bow {
+    position: absolute;
+    height: auto;
+    object-fit: contain;
+    z-index: 20;
+    pointer-events: none;
+}
+
+/* TOP LEFT */
+
+.bow-top-left {
+    width: 140px;
+    top: -25px;
+    left: -47px;
+}
+
+/* BOTTOM LEFT */
+
+.bow-bottom-left {
+    width: 190px;
+    bottom: -35px;
+    left: -35px;
+}
+
+/* BOTTOM RIGHT */
+
+.bow-bottom-right {
+    width: 190px;
+    bottom: -35px;
+    right: -37px;
+}
+
+/* TOP CENTER */
+
+.bow-top-center {
+    width: 190px;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+/* ===== TABLET ===== */
+
+body[data-device="tablet"] .bow-bottom-left,
+body[data-device="tablet"] .bow-bottom-right {
+    width: 160px;
+    bottom: -30px;
+}
+
+body[data-device="tablet"] .bow-top-center {
+    width: 155px;
+    top: 8px;
+}
+
+
+/* ===== PHONE ===== */
+
+body[data-device="phone"] .bow-top-left {
+    width: 90px;
+    top: -12px;
+    left: -30px;
+}
+
+body[data-device="phone"] .bow-bottom-left,
+body[data-device="phone"] .bow-bottom-right {
+    width: 135px;
+    bottom: -22px;
+}
+
+body[data-device="phone"] .bow-bottom-left {
+    left: -15px;
+}
+
+body[data-device="phone"] .bow-bottom-right {
+    right: -15px;
+}
+
+body[data-device="phone"] .bow-top-center {
+    width: 135px;
+    top: 5px;
+}
+
+/* ===== SIDE DECORATION ===== */
+
+.side-decor {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 140px;
+    height: 75%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.side-decor span {
+    position: absolute;
+    display: block;
+    font-family: serif;
+    color: #c77b99;
+    opacity: 0.85;
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+/* LEFT SIDE */
+
+.left-side-decor {
+    left: -110px;
+}
+
+.left-side-decor span:nth-child(1) {
+    left: 115px;
+    top: 8%;
+    font-size: 27px;
+}
+
+.left-side-decor span:nth-child(2) {
+    left: 15px;
+    top: 20%;
+    font-size: 22px;
+}
+
+.left-side-decor span:nth-child(3) {
+    left: 105px;
+    top: 42%;
+    font-size: 30px;
+}
+
+.left-side-decor span:nth-child(4) {
+    left: 5px;
+    top: 65%;
+    font-size: 25px;
+}
+
+.left-side-decor span:nth-child(5) {
+    left: 120px;
+    top: 85%;
+    font-size: 23px;
+}
+
+/* RIGHT SIDE */
+
+.right-side-decor {
+    right: -110px;
+}
+
+.right-side-decor span:nth-child(1) {
+    right: 115px;
+    top: 10%;
+    font-size: 25px;
+}
+
+.right-side-decor span:nth-child(2) {
+    right: 10px;
+    top: 25%;
+    font-size: 30px;
+}
+
+.right-side-decor span:nth-child(3) {
+    right: 105px;
+    top: 48%;
+    font-size: 22px;
+}
+
+.right-side-decor span:nth-child(4) {
+    right: 5px;
+    top: 68%;
+    font-size: 27px;
+}
+
+.right-side-decor span:nth-child(5) {
+    right: 120px;
+    top: 88%;
+    font-size: 24px;
+}
+
+/* TABLET */
+
+body[data-device="tablet"] .side-decor {
+    height: 70%;
+}
+
+body[data-device="tablet"] .side-decor span {
+    font-size: 21px;
+}
+
+/* PHONE */
+
+body[data-device="phone"] .side-decor {
+    height: 65%;
+    width: 90px;
+}
+
+body[data-device="phone"] .left-side-decor {
+    left: -65px;
+}
+
+body[data-device="phone"] .right-side-decor {
+    right: -65px;
+}
+
+body[data-device="phone"] .side-decor span {
+    font-size: 17px;
+}
+
+/* SPARKLE ANIMATION */
+
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0.55;
+        transform: scale(0.9);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.12);
+    }
+}
+
+/* ===== HELLO KITTY ANIMATION ===== */
+
+.hello-kitty {
+    animation: kittyPulse 3s ease-in-out infinite;
+    transform-origin: center;
+}
+
+@keyframes kittyPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+    }
+}
+
+/* ===== DECORATIVE BOWS ANIMATION ===== */
+
+.decorative-bow {
+    animation: bowFloat 4s ease-in-out infinite;
+    transform-origin: center;
+}
+
+@keyframes bowFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -5px;
+    }
+}
+
+/* ===== TOP CENTER BOW ===== */
+
+.bow-top-center {
+    animation: topBowBounce 3s ease-in-out infinite;
+}
+
+@keyframes topBowBounce {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -7px;
+    }
+}
+
+/* ===== DIFFERENT ANIMATION DELAYS ===== */
+
+.bow-top-left {
+    animation-delay: 0.5s;
+}
+
+.bow-bottom-left {
+    animation-delay: 1s;
+}
+
+.bow-bottom-right {
+    animation-delay: 1.5s;
+}
+
+/* ===== DEVICE BUTTONS ===== */
+
+.device-button {
+    padding: 10px 22px;
+    border: 1px solid #edc3d0;
+    border-radius: 30px;
+    background: #fff;
+    color: #9d5872;
+    font-family: inherit;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.device-button span {
+    margin-right: 6px;
+}
+
+/* HOVER EFFECT */
+
+.device-button:hover {
+    background: #fce5ec;
+    border-color: #e994ad;
+    color: #c45f82;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(217, 120, 152, 0.2);
+}
+
+/* ACTIVE BUTTON */
+
+.device-button.active {
+    background: #e994ad;
+    color: white;
+    border-color: #e994ad;
+    box-shadow: 0 5px 14px rgba(217, 120, 152, 0.25);
+}
+
+/* CLICK EFFECT */
+
+.device-button:active {
+    transform: scale(0.94);
+}
+
+/* ===== MENU BUTTON ===== */
+
+.menu-icon {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 42px;
+    height: 42px;
+    background: #fce9ee;
+    color: #a34f70;
+    border: 1px solid #f4c5d2;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.menu-icon:hover {
+    background: #e994ad;
+    color: white;
+    transform: rotate(90deg) scale(1.1);
+    box-shadow: 0 5px 15px rgba(217, 120, 152, 0.25);
+}
+
+.menu-icon:active {
+    transform: rotate(90deg) scale(0.9);
+}
+
+/* =================================
+   THE BIRTHDAY CLUB - LOGIN PAGE
+================================= */
+
+.login-page {
+    background: #f8dce5;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.login-card {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    padding: 55px 65px 35px;
+    background: #fff9f5;
+    border: 2px solid #f4c5d2;
+    border-radius: 28px;
+    box-shadow: 0 15px 40px rgba(158, 83, 111, 0.15);
+    text-align: center;
+    overflow: hidden;
+}
+
+/* BRAND */
+
+.login-brand h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-style: italic;
+    font-weight: 500;
+    color: #a34f70;
+}
+
+.login-brand p {
+    margin-top: 8px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #a65c76;
+}
+
+/* LOGIN CONTENT */
+
+.login-content {
+    margin-top: 45px;
+}
+
+.login-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: 500;
+    color: #d47e9b;
+}
+
+.login-subtitle {
+    margin-top: 8px;
+    font-size: 18px;
+    color: #a65c76;
+}
+
+/* USER CARDS */
+
+.user-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.user-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px;
+    background: white;
+    border: 1px solid #edc3d0;
+    border-radius: 18px;
+    color: #9d5872;
+    font-family: inherit;
+    font-size: 21px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.user-icon {
+    font-size: 22px;
+    color: #d97898;
+}
+
+.user-card:hover {
+    background: #fce9ee;
+    border-color: #e994ad;
+    transform: translateY(-4px);
+}
+
+.user-card.active {
+    background: #e994ad;
+    color: white;
+    border-color: #e994ad;
+    box-shadow: 0 5px 14px rgba(217, 120, 152, 0.2);
+}
+
+.user-card.active .user-icon {
+    color: white;
+}
+
+/* PASSWORD */
+
+.password-section {
+    text-align: left;
+    margin-top: 25px;
+}
+
+.password-section label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 19px;
+    color: #a34f70;
+}
+
+.password-wrapper {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #edc3d0;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.password-wrapper:focus-within {
+    border-color: #e994ad;
+    box-shadow: 0 0 0 3px rgba(233, 148, 173, 0.15);
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #8d405b;
+    font-family: inherit;
+    font-size: 18px;
+}
+
+.password-wrapper input::placeholder {
+    color: #c99aaa;
+}
+
+.show-password {
+    padding: 12px;
+    border: none;
+    background: transparent;
+    color: #d47e9b;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* LOG IN BUTTON */
+
+.login-button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 16px;
+    border: none;
+    border-radius: 35px;
+    background: #e994ad;
+    color: white;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background: #d97898;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(217, 120, 152, 0.2);
+}
+
+.login-button:active {
+    transform: scale(0.97);
+}
+
+/* MESSAGES */
+
+.login-message {
+    min-height: 22px;
+    margin-top: 12px;
+    font-size: 16px;
+    color: #c45f82;
+}
+
+/* FOOTER */
+
+.login-footer {
+    margin-top: 25px;
+    font-size: 16px;
+    font-style: italic;
+    color: #a65c76;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 30px;
+    color: #a65c76;
+    font-size: 17px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    color: #d47e9b;
+}
+
+/* PHONE */
+
+@media (max-width: 600px) {
+
+    .login-page {
+        padding: 12px;
+    }
+
+    .login-card {
+        padding: 40px 22px 25px;
+    }
+
+    .login-brand h1 {
+        font-size: 34px;
+    }
+
+    .login-content {
+        margin-top: 35px;
+    }
+
+    .login-content h2 {
+        font-size: 25px;
+    }
+
+    .user-options {
+        gap: 10px;
+    }
+
+    .user-card {
+        padding: 15px 8px;
+        font-size: 18px;
+    }
+
+    .password-wrapper input {
+        font-size: 16px;
+    }
+}
+
+/* ===== LOGIN SIDE DECORATION ===== */
+
+.login-card {
+    overflow: visible;
+}
+
+.login-card .side-decor {
+    width: 110px;
+    height: 75%;
+    z-index: 1;
+}
+
+.login-card .left-side-decor {
+    left: -55px;
+}
+
+.login-card .right-side-decor {
+    right: -55px;
+}
+
+/* LEFT SYMBOLS */
+
+.login-card .left-side-decor span:nth-child(1) {
+    left: 58px;
+}
+
+.login-card .left-side-decor span:nth-child(2) {
+    left: 5px;
+}
+
+.login-card .left-side-decor span:nth-child(3) {
+    left: 62px;
+}
+
+.login-card .left-side-decor span:nth-child(4) {
+    left: 10px;
+}
+
+.login-card .left-side-decor span:nth-child(5) {
+    left: 70px;
+}
+
+/* RIGHT SYMBOLS */
+
+.login-card .right-side-decor span:nth-child(1) {
+    right: 58px;
+}
+
+.login-card .right-side-decor span:nth-child(2) {
+    right: 5px;
+}
+
+.login-card .right-side-decor span:nth-child(3) {
+    right: 62px;
+}
+
+.login-card .right-side-decor span:nth-child(4) {
+    right: 10px;
+}
+
+.login-card .right-side-decor span:nth-child(5) {
+    right: 70px;
+}
+
+/* ===== LOGIN DEVICE ADAPTATION ===== */
+
+/* TABLET */
+
+body[data-device="tablet"] .login-card {
+    max-width: 760px;
+    padding: 40px 45px;
+}
+
+body[data-device="tablet"] .login-brand h1 {
+    font-size: 48px;
+}
+
+/* PHONE */
+
+body[data-device="phone"] .login-card {
+    max-width: 430px;
+    padding: 35px 22px 25px;
+}
+
+body[data-device="phone"] .login-brand h1 {
+    font-size: 34px;
+}
+
+body[data-device="phone"] .login-brand p {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+body[data-device="phone"] .login-content {
+    margin-top: 30px;
+}
+
+body[data-device="phone"] .login-content h2 {
+    font-size: 25px;
+}
+
+body[data-device="phone"] .user-options {
+    gap: 10px;
+}
+
+body[data-device="phone"] .user-card {
+    padding: 14px 8px;
+    font-size: 18px;
+}
+
+body[data-device="phone"] .login-card .side-decor {
+    transform: translateY(-50%) scale(0.8);
+}
+
+/* ===== LOGIN SIDE DECORATION FIX ===== */
+
+.login-card {
+    position: relative;
+    overflow: visible;
+}
+
+.login-card .side-decor {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 90px;
+    height: 75%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* LEFT */
+
+.login-card .left-side-decor {
+    left: -35px;
+}
+
+/* RIGHT */
+
+.login-card .right-side-decor {
+    right: -35px;
+}
+
+/* Keep symbols close to the card */
+
+.login-card .side-decor span {
+    position: absolute;
+}
+
+/* ===== PHONE ===== */
+
+body[data-device="phone"] .login-card .side-decor {
+    width: 65px;
+    height: 65%;
+}
+
+body[data-device="phone"] .login-card .left-side-decor {
+    left: -25px;
+}
+
+body[data-device="phone"] .login-card .right-side-decor {
+    right: -25px;
+}
+
+/* ===== TABLET ===== */
+
+body[data-device="tablet"] .login-card .left-side-decor {
+    left: -40px;
+}
+
+body[data-device="tablet"] .login-card .right-side-decor {
+    right: -40px;
+}
+
+
+/* ==================================
+   LOGIN PAGE - IMAGE POSITIONING
+   ================================== */
+
+/* PHONE - твої початкові налаштування */
+body[data-device="phone"] .login-top-left {
+    width: 155px;
+    top: 23px;
+    left: -43px;
+}
+
+body[data-device="phone"] .login-bottom-right {
+    width: 145px;
+    bottom: -37px;
+    right: -12px;
+}
+
+
+/* TABLET - налаштовуй самостійно */
+body[data-device="tablet"] .login-top-left {
+    width: 267px;
+    top: 23px;
+    left: -73px;
+}
+
+body[data-device="tablet"] .login-bottom-right {
+    width: 233px;
+    bottom: -66px;
+    right: -44px;
+}
+
+
+/* LAPTOP - налаштовуй самостійно */
+body[data-device="laptop"] .login-top-left {
+    width: 267px;
+    top: 23px;
+    left: -73px;
+}
+
+body[data-device="laptop"] .login-bottom-right {
+    width: 233px;
+    bottom: -66px;
+    right: -44px;
+}
+
+
+/* BASE IMAGE SETTINGS */
+
+.login-corner-image {
+    position: absolute;
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+    z-index: 2;
+}
+
+
+/* ===== LOGIN IMAGES BASE SETTINGS ===== */
+
+.login-corner-image {
+    position: absolute;
+    display: block;
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.login-card {
+    position: relative;
+    overflow: visible;
+}
+
+
+/* ===== LOGIN IMAGES ANIMATION ===== */
+
+/* DC - gentle floating */
+.login-top-left {
+    animation: kittyFloat 4s ease-in-out infinite;
+}
+
+/* AB - gentle floating, different rhythm */
+.login-bottom-right {
+    animation: kittyFloat 5s ease-in-out infinite;
+    animation-delay: 0.8s;
+}
+
+@keyframes kittyFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-6px) rotate(2deg);
+    }
+}
+
+/* Smaller movement on phone */
+body[data-device="phone"] .login-top-left,
+body[data-device="phone"] .login-bottom-right {
+    animation-name: kittyFloatPhone;
+}
+
+@keyframes kittyFloatPhone {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-3px) rotate(1deg);
+    }
+}
+
+/* ===== LOGIN PAGE ENTRANCE ANIMATION ===== */
+
+/* Поява основної картки */
+.login-card {
+    animation: cardAppear 0.8s ease-out both;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Поява заголовка */
+.login-brand {
+    animation: itemAppear 0.7s ease-out 0.2s both;
+}
+
+/* Поява карток користувачів */
+.login-card .user-card {
+    animation: itemAppear 0.6s ease-out both;
+}
+
+.login-card .user-card:nth-child(1) {
+    animation-delay: 0.35s;
+}
+
+.login-card .user-card:nth-child(2) {
+    animation-delay: 0.45s;
+}
+
+.login-card .user-card:nth-child(3) {
+    animation-delay: 0.55s;
+}
+
+.login-card .user-card:nth-child(4) {
+    animation-delay: 0.65s;
+}
+
+/* Загальна анімація елементів */
+@keyframes itemAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Для тих, хто вимкнув анімації в системі */
+@media (prefers-reduced-motion: reduce) {
+    .login-card,
+    .login-brand,
+    .login-card .user-card {
+        animation: none;
+    }
+}
+
+/* ===== HOMEPAGE ENTRANCE ANIMATION ===== */
+
+.welcome-card {
+    animation: welcomeAppear 0.9s ease-out both;
+}
+
+@keyframes welcomeAppear {
+    from {
+        opacity: 0;
+        transform: translateY(22px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ===== DEVICE VIEW TRANSITIONS ===== */
+
+/* Плавна зміна розмірів основної картки */
+.welcome-card {
+    transition:
+        max-width 0.55s ease,
+        min-height 0.55s ease,
+        padding 0.55s ease,
+        border-radius 0.55s ease;
+}
+
+/* Плавна зміна розміру Hello Kitty */
+.hello-kitty {
+    transition:
+        width 0.55s ease,
+        height 0.55s ease;
+}
+
+/* Плавне перемикання кнопок */
+.device-button {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}

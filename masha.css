@@ -1,0 +1,799 @@
+
+/* =====================================
+   GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: #170d19;
+    font-family: Georgia, serif;
+    color: #f2d5ee;
+}
+
+
+/* =====================================
+   MAIN PAGE
+===================================== */
+
+.masha-page {
+    width: min(1100px, 92%);
+    min-height: 90vh;
+    margin: 5vh auto;
+    padding: 30px 55px;
+
+    
+background:
+    radial-gradient(
+        ellipse at center,
+        #492B4B 0%,
+        #301A35 48%,
+        #1D101F 100%
+    );
+
+    border: 1px solid rgba(213, 150, 205, 0.25);
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0 0 35px rgba(0, 0, 0, 0.35);
+
+    animation: pageAppear 1s ease;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.masha-header {
+    text-align: center;
+    padding: 10px 0 35px;
+}
+
+.header-title {
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #d9a7d5;
+}
+
+.header-subtitle {
+    margin-top: 8px;
+    font-size: 12px;
+    font-style: italic;
+    color: #a987a9;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.masha-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+
+/* =====================================
+   IMAGES - GENERAL SETTINGS
+===================================== */
+
+.character {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    --image-width: 100%;
+    --image-x: 0px;
+    --image-y: 0px;
+}
+
+.character img {
+    display: block;
+
+    width: var(--image-width);
+    max-width: 620px;
+    height: auto;
+
+    object-fit: contain;
+
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.4));
+
+    transform: translate(
+        var(--image-x),
+        var(--image-y)
+    );
+
+    transition: transform 0.3s ease;
+}
+
+
+/* =====================================
+   IMAGE SPACING
+===================================== */
+
+.character-top {
+    margin-bottom: -15px;
+}
+
+.character-bottom {
+    margin-top: -5px;
+}
+
+
+/* =====================================
+   CENTRAL TEXT
+===================================== */
+
+.welcome-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    text-align: center;
+
+    padding: 35px 10px 40px;
+}
+
+
+/* WELCOME TO */
+
+.welcome-small {
+    font-size: clamp(24px, 4vw, 38px);
+    font-style: italic;
+    letter-spacing: 2px;
+    color: #d9a3d5;
+
+    margin-bottom: 5px;
+}
+
+
+/* MAIN TITLE */
+
+.welcome-content h1 {
+    font-size: clamp(42px, 8vw, 88px);
+    font-weight: normal;
+    font-style: italic;
+
+    color: #e8b5e4;
+    line-height: 1.15;
+
+    text-shadow: 0 0 12px rgba(219, 145, 211, 0.25);
+}
+
+
+/* DECORATIVE LINE */
+
+.title-line {
+    width: 130px;
+    height: 1px;
+
+    margin: 22px auto;
+
+    background-color: #b77eae;
+}
+
+
+/* DESCRIPTION */
+
+.welcome-description {
+    font-size: clamp(14px, 2.5vw, 21px);
+    font-style: italic;
+    letter-spacing: 2px;
+
+    color: #c69bc1;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.masha-footer {
+    text-align: center;
+    padding: 25px 10px 10px;
+}
+
+.masha-footer p {
+    font-size: 17px;
+    font-style: italic;
+    letter-spacing: 1px;
+    color: #d4a2cf;
+}
+
+
+/* =====================================
+   ANIMATION
+===================================== */
+
+@keyframes pageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   PHONE SETTINGS
+===================================== */
+
+body[data-device="phone"] .masha-page {
+    width: min(390px, 100%);
+    min-height: 100vh;
+
+    margin: 0 auto;
+    padding: 22px 18px;
+
+    border-radius: 0;
+    border: none;
+}
+
+body[data-device="phone"] .masha-header {
+    padding: 15px 0 25px;
+}
+
+body[data-device="phone"] .header-title {
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+body[data-device="phone"] .header-subtitle {
+    font-size: 11px;
+}
+
+body[data-device="phone"] .character-top {
+    margin-bottom: -5px;
+}
+
+body[data-device="phone"] .welcome-content {
+    padding: 30px 0 35px;
+}
+
+body[data-device="phone"] .welcome-small {
+    font-size: 27px;
+}
+
+body[data-device="phone"] .welcome-content h1 {
+    font-size: clamp(39px, 10vw, 62px);
+}
+
+body[data-device="phone"] .title-line {
+    margin: 17px auto;
+    width: 95px;
+}
+
+body[data-device="phone"] .welcome-description {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+body[data-device="phone"] .masha-footer {
+    padding-top: 20px;
+}
+
+
+/* =====================================
+   TABLET SETTINGS
+===================================== */
+
+body[data-device="tablet"] .masha-page {
+    width: min(768px, 96%);
+    min-height: 90vh;
+
+    margin: 3vh auto;
+    padding: 30px 40px;
+}
+
+
+/* =====================================
+   LAPTOP SETTINGS
+===================================== */
+
+body[data-device="laptop"] .masha-page {
+    width: min(1100px, 92%);
+    min-height: 90vh;
+
+    margin: 5vh auto;
+    padding: 30px 55px;
+}
+
+
+/* =====================================
+   IMAGE POSITION - PHONE
+===================================== */
+
+/* FIRST IMAGE */
+
+body[data-device="phone"] .character-top {
+    --image-width: 65%;
+    --image-x: -40px;
+    --image-y: 170px;
+}
+
+/* SECOND IMAGE */
+
+body[data-device="phone"] .character-bottom {
+    --image-width: 66%;
+    --image-x: -99px;
+    --image-y: 153px;
+}
+
+
+/* =====================================
+   IMAGE POSITION - TABLET
+===================================== */
+
+body[data-device="tablet"] .character-top {
+    --image-width: 47%;
+    --image-x: -113px;
+    --image-y: 96px;
+}
+
+body[data-device="tablet"] .character-bottom {
+    --image-width: 55%;
+    --image-x: -233px;
+    --image-y: 79px;
+}
+
+
+/* =====================================
+   IMAGE POSITION - LAPTOP
+===================================== */
+
+body[data-device="laptop"] .character-top {
+    --image-width: 33%;
+    --image-x: -198px;
+    --image-y: 88px;
+}
+
+body[data-device="laptop"] .character-bottom {
+    --image-width: 39%;
+    --image-x: -358px;
+    --image-y: 80px;
+}
+
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+.masha-hero {
+    position: relative;
+    overflow: visible;
+}
+
+.welcome-content {
+    position: relative;
+    z-index: 2;
+}
+
+.character {
+    position: absolute;
+    z-index: 1;
+}
+
+.character img {
+    width: var(--image-width);
+    height: auto;
+    display: block;
+}
+
+.character-top {
+    top: var(--image-y);
+    left: var(--image-x);
+}
+
+.character-bottom {
+    bottom: var(--image-y);
+    right: var(--image-x);
+}
+
+.character-bottom img {
+    transform: scaleX(-1);
+}
+
+
+/* =====================================
+   SOFT IMAGE BOTTOM FADE
+===================================== */
+
+.character img {
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        black 75%,
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        black 55%,
+        transparent 90%
+    );
+}
+
+
+/* ===== SIDE DECORATIONS ===== */
+
+.side-decor {
+    position: fixed;
+    top: 12%;
+    bottom: 12%;
+    width: 65px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.left-side-decor {
+    left: 12px;
+}
+
+.right-side-decor {
+    right: 12px;
+}
+
+.side-decor span {
+    display: block;
+    font-size: 23px;
+    opacity: 0.7;
+    animation: sideSparkle 3s ease-in-out infinite;
+}
+
+.side-decor span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.side-decor span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.side-decor span:nth-child(4) {
+    animation-delay: 1.5s;
+}
+
+.side-decor span:nth-child(5) {
+    animation-delay: 2s;
+}
+
+@keyframes sideSparkle {
+    0%, 100% {
+        opacity: 0.4;
+        transform: translateY(0) scale(0.9);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-7px) scale(1.12);
+    }
+}
+
+/* ===== ELEMENT APPEARANCE ===== */
+
+@keyframes itemAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Text and page elements */
+
+.welcome-content {
+    animation: itemAppear 0.9s ease-out both;
+}
+
+.nastya-header,
+.nastya-footer {
+    animation: itemAppear 1s ease-out both;
+}
+
+/* Character images */
+
+.character img {
+    animation: characterAppear 1.2s ease-out both;
+}
+
+@keyframes characterAppear {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* ===== MASHA'S IMAGE ANIMATIONS ===== */
+
+/* FIRST IMAGE */
+.character-top img {
+    animation: gentleTop 5s ease-in-out infinite;
+}
+
+@keyframes gentleTop {
+    0%, 100% { rotate: 0deg; }
+    50% { rotate: 2deg; }
+}
+
+/* SECOND IMAGE */
+.character-bottom img {
+    animation: gentleBottom 5.5s ease-in-out infinite;
+}
+
+@keyframes gentleBottom {
+    0%, 100% { rotate: 0deg; }
+    50% { rotate: -2deg; }
+}
+
+/* =====================================
+   MASHA'S BIRTHDAY INVITATION
+===================================== */
+
+.invitation-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(15, 7, 17, 0.88);
+    backdrop-filter: blur(8px);
+}
+
+.invitation-popup {
+    width: min(460px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #492B4B,
+        #301A35,
+        #1D101F
+    );
+
+    border: 1px solid rgba(217, 167, 213, 0.45);
+    border-radius: 22px;
+
+    box-shadow: 0 0 35px rgba(217, 145, 211, 0.2);
+
+    color: #f2d5ee;
+    animation: itemAppear 0.8s ease both;
+}
+
+.invitation-title {
+    margin-bottom: 25px;
+
+    font-size: 27px;
+    font-weight: normal;
+    font-style: italic;
+
+    color: #e8b5e4;
+}
+
+.envelope-image-button {
+    display: block;
+    width: min(210px, 75%);
+    margin: 0 auto;
+
+    padding: 0;
+
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+.envelope-image-button:hover {
+    transform: scale(1.06);
+}
+
+.envelope-image-button img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    filter: drop-shadow(0 8px 15px rgba(0, 0, 0, 0.35));
+}
+
+.envelope-hint {
+    margin-top: 15px;
+
+    font-size: 15px;
+    font-style: italic;
+    color: #d9a7d5;
+}
+
+.invitation-letter {
+    padding-top: 15px;
+
+    font-size: 16px;
+    line-height: 1.7;
+    color: #f2d5ee;
+
+    animation: itemAppear 0.7s ease both;
+}
+
+.invitation-letter p {
+    margin: 12px 0;
+}
+
+.invitation-letter h2 {
+    margin: 20px 0 10px;
+
+    font-size: 32px;
+    font-weight: normal;
+    font-style: italic;
+    color: #e8b5e4;
+}
+
+.wishlist-button,
+.letter-close {
+    display: inline-block;
+
+    margin-top: 18px;
+    padding: 11px 20px;
+
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+
+    color: #301A35;
+    background: #e8b5e4;
+
+    border: 1px solid #d9a7d5;
+    border-radius: 25px;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.wishlist-button:hover,
+.letter-close:hover {
+    background: #f2d5ee;
+    transform: translateY(-2px);
+}
+
+.letter-close {
+    display: block;
+    margin: 18px auto 0;
+}
+
+
+/* =====================================
+   BIRTHDAY COUNTDOWN
+===================================== */
+
+.birthday-countdown {
+    padding: 35px 10px 25px;
+    text-align: center;
+    animation: itemAppear 0.8s ease both;
+}
+
+.birthday-countdown h2 {
+    margin-bottom: 25px;
+
+    font-size: clamp(25px, 5vw, 38px);
+    font-weight: normal;
+    font-style: italic;
+
+    color: #e8b5e4;
+}
+
+.countdown-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.countdown-item {
+    min-width: 85px;
+    padding: 15px 10px;
+
+    background: rgba(217, 167, 213, 0.09);
+    border: 1px solid rgba(217, 167, 213, 0.3);
+    border-radius: 15px;
+}
+
+.countdown-item span {
+    display: block;
+
+    font-size: 32px;
+    color: #e8b5e4;
+}
+
+.countdown-item p {
+    margin-top: 5px;
+
+    font-size: 13px;
+    color: #c69bc1;
+}
+
+.countdown-wishlist {
+    display: table;
+    margin: 25px auto 0;
+}
+
+
+/* Make hidden elements stay hidden */
+
+.invitation-letter[hidden],
+.birthday-countdown[hidden] {
+    display: none !important;
+}
+
+
+/* PHONE */
+
+@media (max-width: 480px) {
+    .invitation-popup {
+        padding: 28px 18px;
+    }
+
+    .invitation-title {
+        font-size: 24px;
+    }
+
+    .invitation-letter {
+        font-size: 14px;
+    }
+
+    .countdown-grid {
+        gap: 8px;
+    }
+
+    .countdown-item {
+        min-width: 65px;
+        padding: 12px 7px;
+    }
+
+    .countdown-item span {
+        font-size: 25px;
+    }
+}

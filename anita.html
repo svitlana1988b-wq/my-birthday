@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anita's World</title>
+    <link rel="stylesheet" href="anita.css">
+
+    <link rel="stylesheet" href="snow.css">
+
+</head>
+
+<body>
+
+<script src="device.js"></script>
+
+<main class="anita-page">
+
+    <!-- HEADER -->
+    <header class="anita-header">
+        <div class="header-title">THE BIRTHDAY CLUB</div>
+        <div class="header-subtitle">A special place for you</div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <section class="anita-hero">
+
+        <!-- FIRST IMAGE -->
+        <div class="character character-top">
+            <img src="images/anita1.png" alt="Anita's world">
+        </div>
+
+        <!-- CENTRAL TITLE -->
+        <div class="welcome-content">
+
+            <p class="welcome-small">welcome to</p>
+
+            <h1>Anita's World</h1>
+
+            <div class="title-line"></div>
+
+            <p class="welcome-description">
+                a little world of mystery and magic
+            </p>
+
+        </div>
+
+        <!-- SECOND IMAGE -->
+        <div class="character character-middle">
+            <img src="images/anita2.png" alt="Anita's world">
+        </div>
+
+        <!-- THIRD IMAGE -->
+        <div class="character character-bottom">
+            <img src="images/anita3.png" alt="Anita's world">
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="anita-footer">
+        <p>made especially for Anita</p>
+    </footer>
+
+    <!-- BIRTHDAY COUNTDOWN -->
+    <section class="birthday-countdown" id="birthdayCountdown" hidden>
+
+        <h2>Until the special day ♡</h2>
+
+        <div class="countdown-grid">
+
+            <div class="countdown-item">
+                <span id="days">00</span>
+                <p>days</p>
+            </div>
+
+            <div class="countdown-item">
+                <span id="hours">00</span>
+                <p>hours</p>
+            </div>
+
+            <div class="countdown-item">
+                <span id="minutes">00</span>
+                <p>minutes</p>
+            </div>
+
+            <div class="countdown-item">
+                <span id="seconds">00</span>
+                <p>seconds</p>
+            </div>
+
+        </div>
+
+        <a
+            href="https://rewish.io/CKsDAA/wishes"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="wishlist-button countdown-wishlist"
+        >
+            MY WISHLIST ♡
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- INVITATION POPUP -->
+<div class="invitation-overlay" id="invitationOverlay" style="display: none;">
+
+    <div class="invitation-popup">
+
+        <h2 class="invitation-title">You've got mail ♡</h2>
+
+        <button
+            class="envelope-image-button"
+            id="envelopeButton"
+            aria-label="Open your invitation"
+            aria-expanded="false"
+        >
+            <img src="images/envelope.png" alt="A special invitation">
+        </button>
+
+        <p class="envelope-hint" id="envelopeHint">
+            open me ♡
+        </p>
+
+        <!-- INVITATION LETTER -->
+        <div class="invitation-letter" id="invitationLetter" hidden>
+
+            <p>Dear Anita,</p>
+
+            <p>
+                I'd love you to join me for my birthday celebration!
+            </p>
+
+            <h2>December 22</h2>
+
+            <p><strong>Time:</strong> 13:00</p>
+
+            <p><strong>Place:</strong> Okay Sushi, Okay Pizza Café</p>
+
+            <p>You already know where it is ♡</p>
+
+            <p>
+                I can't wait to celebrate this day with you!
+            </p>
+
+            <a
+                href="https://rewish.io/CKsDAA/wishes"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="wishlist-button"
+            >
+                MY WISHLIST ♡
+            </a>
+
+            <button id="closeInvitation" class="letter-close">
+                LET'S CELEBRATE ♡
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- LEFT SIDE DECORATION -->
+<div class="side-decor left-side-decor">
+    <span>୨୧</span>
+    <span>⋆｡˚</span>
+    <span>✧</span>
+    <span>₊˚⊹☆</span>
+    <span>｡･:*˚</span>
+</div>
+
+<!-- RIGHT SIDE DECORATION -->
+<div class="side-decor right-side-decor">
+    <span>˚ ༘ ⋆｡˚</span>
+    <span>✦</span>
+    <span>୨୧</span>
+    <span>⊹☆</span>
+    <span>✧･ﾟ: *</span>
+</div>
+
+<script src="anita.js"></script>
+
+<script src="snow.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,824 @@
+
+/* =====================================
+   GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #170B0A;
+    font-family: Georgia, serif;
+    color: #E8D5C5;
+}
+
+
+/* =====================================
+   MAIN PAGE
+===================================== */
+
+.anita-page {
+    width: min(1100px, 92%);
+    min-height: 90vh;
+    margin: 5vh auto;
+    padding: 30px 55px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #922B30 0%,
+            #35100F 48%,
+            #170B0A 100%
+        );
+
+    border: 1px solid rgba(177, 138, 98, 0.3);
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0 0 35px rgba(0, 0, 0, 0.45);
+
+    animation: pageAppear 1s ease;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.anita-header {
+    text-align: center;
+    padding: 10px 0 35px;
+}
+
+.header-title {
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #B18A62;
+}
+
+.header-subtitle {
+    margin-top: 8px;
+    font-size: 12px;
+    font-style: italic;
+    color: #E8D5C5;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.anita-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+    position: relative;
+    overflow: visible;
+}
+
+
+/* =====================================
+   IMAGES - GENERAL SETTINGS
+===================================== */
+
+.character {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    position: absolute;
+    z-index: 1;
+
+    --image-width: 100%;
+    --image-x: 0px;
+    --image-y: 0px;
+}
+
+.character img {
+    display: block;
+
+    width: var(--image-width);
+    max-width: 620px;
+    height: auto;
+
+    object-fit: contain;
+
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.5));
+
+    transform: translate(
+        var(--image-x),
+        var(--image-y)
+    );
+
+    transition: transform 0.3s ease;
+}
+
+
+/* =====================================
+   CENTRAL TEXT
+===================================== */
+
+.welcome-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    text-align: center;
+
+    padding: 35px 10px 40px;
+}
+
+.welcome-small {
+    font-size: clamp(24px, 4vw, 38px);
+    font-style: italic;
+    letter-spacing: 2px;
+    color: #B18A62;
+
+    margin-bottom: 5px;
+}
+
+.welcome-content h1 {
+    font-size: clamp(42px, 8vw, 88px);
+    font-weight: normal;
+    font-style: italic;
+
+    color: #E8D5C5;
+    line-height: 1.15;
+
+    text-shadow: 0 0 12px rgba(146, 43, 48, 0.45);
+}
+
+.title-line {
+    width: 130px;
+    height: 1px;
+
+    margin: 22px auto;
+
+    background-color: #B18A62;
+}
+
+.welcome-description {
+    font-size: clamp(14px, 2.5vw, 21px);
+    font-style: italic;
+    letter-spacing: 2px;
+
+    color: #E8D5C5;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.anita-footer {
+    text-align: center;
+    padding: 25px 10px 10px;
+}
+
+.anita-footer p {
+    font-size: 17px;
+    font-style: italic;
+    letter-spacing: 1px;
+    color: #B18A62;
+}
+
+
+/* =====================================
+   ANIMATION
+===================================== */
+
+@keyframes pageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   PHONE SETTINGS
+===================================== */
+
+body[data-device="phone"] .anita-page {
+    width: min(390px, 100%);
+    min-height: 100vh;
+
+    margin: 0 auto;
+    padding: 22px 18px;
+
+    border-radius: 0;
+    border: none;
+}
+
+body[data-device="phone"] .anita-header {
+    padding: 15px 0 25px;
+}
+
+body[data-device="phone"] .header-title {
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+body[data-device="phone"] .header-subtitle {
+    font-size: 11px;
+}
+
+body[data-device="phone"] .welcome-content {
+    padding: 30px 0 35px;
+}
+
+body[data-device="phone"] .welcome-small {
+    font-size: 27px;
+}
+
+body[data-device="phone"] .welcome-content h1 {
+    font-size: clamp(39px, 10vw, 62px);
+}
+
+body[data-device="phone"] .title-line {
+    margin: 17px auto;
+    width: 95px;
+}
+
+body[data-device="phone"] .welcome-description {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+body[data-device="phone"] .anita-footer {
+    padding-top: 20px;
+}
+
+
+/* =====================================
+   TABLET SETTINGS
+===================================== */
+
+body[data-device="tablet"] .anita-page {
+    width: min(768px, 96%);
+    min-height: 90vh;
+
+    margin: 3vh auto;
+    padding: 30px 40px;
+}
+
+
+/* =====================================
+   LAPTOP SETTINGS
+===================================== */
+
+body[data-device="laptop"] .anita-page {
+    width: min(1100px, 92%);
+    min-height: 90vh;
+
+    margin: 5vh auto;
+    padding: 30px 55px;
+}
+
+
+/* =====================================
+   IMAGE POSITION - PHONE
+===================================== */
+
+/* FIRST IMAGE */
+
+body[data-device="phone"] .character-top {
+    --image-width: 65%;
+    --image-x: -40px;
+    --image-y: 158px;
+
+    top: var(--image-y);
+    left: var(--image-x);
+}
+
+/* SECOND IMAGE */
+
+body[data-device="phone"] .character-middle {
+    --image-width: 38%;
+    --image-x: 66px;
+    --image-y: -155px;
+
+    top: 330px;
+    right: -65px;
+}
+
+/* THIRD IMAGE */
+
+body[data-device="phone"] .character-bottom {
+    --image-width: 40%;
+    --image-x: 99px;
+    --image-y: 193px;
+
+    bottom: var(--image-y);
+    right: var(--image-x);
+}
+
+
+/* =====================================
+   IMAGE POSITION - TABLET
+===================================== */
+
+body[data-device="tablet"] .character-top {
+    --image-width: 37%;
+    --image-x: -144px;
+    --image-y: 96px;
+
+    top: var(--image-y);
+    left: var(--image-x);
+}
+
+body[data-device="tablet"] .character-middle {
+    --image-width: 26%;
+    --image-x: 211px;
+    --image-y: -122px;
+
+    top: 330px;
+    right: -100px;
+}
+
+body[data-device="tablet"] .character-bottom {
+    --image-width: 29%;
+    --image-x: 233px;
+    --image-y: 177px;
+
+    bottom: var(--image-y);
+    right: var(--image-x);
+}
+
+
+/* =====================================
+   IMAGE POSITION - LAPTOP
+===================================== */
+
+body[data-device="laptop"] .character-top {
+    --image-width: 33%;
+    --image-x: -210px;
+    --image-y: 63px;
+
+    top: var(--image-y);
+    left: var(--image-x);
+}
+
+body[data-device="laptop"] .character-middle {
+    --image-width: 20%;
+    --image-x: 310px;
+    --image-y: -177px;
+
+    top: 340px;
+    right: -150px;
+}
+
+body[data-device="laptop"] .character-bottom {
+    --image-width: 18%;
+    --image-x: 233px;
+    --image-y: 190px;
+
+    bottom: var(--image-y);
+    right: var(--image-x);
+}
+
+
+/* =====================================
+   IMAGE FLIP
+===================================== */
+
+.character-bottom img {
+    transform: scaleX(-1);
+}
+
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+.character-middle img {
+    filter:
+        saturate(1.45)
+        contrast(1.10)
+        brightness(1.05)
+        drop-shadow(0 12px 18px rgba(0, 0, 0, 0.5));
+}
+
+/* =====================================
+   PHONE - IMAGE LAYER FIX
+===================================== */
+
+body[data-device="phone"] .character-top {
+    z-index: 0 !important;
+}
+
+body[data-device="phone"] .welcome-content {
+    position: relative;
+    z-index: 5 !important;
+}
+
+body[data-device="phone"] .anita-footer {
+    position: relative;
+    z-index: 5 !important;
+}
+
+
+/* ===== SIDE DECORATIONS ===== */
+
+.side-decor {
+    position: fixed;
+    top: 12%;
+    bottom: 12%;
+    width: 65px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.left-side-decor {
+    left: 12px;
+}
+
+.right-side-decor {
+    right: 12px;
+}
+
+.side-decor span {
+    display: block;
+    font-size: 23px;
+    opacity: 0.7;
+    animation: sideSparkle 3s ease-in-out infinite;
+}
+
+.side-decor span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.side-decor span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.side-decor span:nth-child(4) {
+    animation-delay: 1.5s;
+}
+
+.side-decor span:nth-child(5) {
+    animation-delay: 2s;
+}
+
+@keyframes sideSparkle {
+    0%, 100% {
+        opacity: 0.4;
+        transform: translateY(0) scale(0.9);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-7px) scale(1.12);
+    }
+}
+
+/* ===== ELEMENT APPEARANCE ===== */
+
+@keyframes itemAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Text and page elements */
+
+.welcome-content {
+    animation: itemAppear 0.9s ease-out both;
+}
+
+.nastya-header,
+.nastya-footer {
+    animation: itemAppear 1s ease-out both;
+}
+
+/* Character images */
+
+.character img {
+    animation: characterAppear 1.2s ease-out both;
+}
+
+@keyframes characterAppear {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* ===== ANITA'S IMAGE ANIMATIONS ===== */
+
+/* FIRST IMAGE */
+.character-top img {
+    animation: anitaTop 5s ease-in-out infinite;
+}
+
+@keyframes anitaTop {
+    0%, 100% { rotate: 0deg; }
+    50% { rotate: 2deg; }
+}
+
+
+/* SECOND IMAGE */
+.character-middle img {
+    animation: anitaMiddle 5.5s ease-in-out infinite;
+}
+
+@keyframes anitaMiddle {
+    0%, 100% { rotate: 0deg; }
+    50% { rotate: -2deg; }
+}
+
+
+/* THIRD IMAGE */
+.character-bottom img {
+    animation: anitaBottom 6s ease-in-out infinite;
+}
+
+@keyframes anitaBottom {
+    0%, 100% { rotate: 0deg; }
+    50% { rotate: 2deg; }
+}
+
+
+/* =====================================
+   ANITA'S BIRTHDAY INVITATION
+===================================== */
+
+.invitation-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(15, 7, 10, 0.90);
+    backdrop-filter: blur(8px);
+}
+
+.invitation-popup {
+    width: min(460px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #922B30,
+        #681B20,
+        #35100F,
+        #170B0A
+    );
+
+    border: 1px solid rgba(177, 138, 98, 0.5);
+    border-radius: 22px;
+
+    box-shadow: 0 0 35px rgba(146, 43, 48, 0.3);
+
+    color: #E8D5C5;
+
+    animation: itemAppear 0.8s ease both;
+}
+
+.invitation-title {
+    margin-bottom: 25px;
+
+    font-size: 27px;
+    font-weight: normal;
+    font-style: italic;
+
+    color: #E8D5C5;
+}
+
+.envelope-image-button {
+    display: block;
+    width: min(210px, 75%);
+    margin: 0 auto;
+
+    padding: 0;
+
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+.envelope-image-button:hover {
+    transform: scale(1.06);
+}
+
+.envelope-image-button img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    filter: drop-shadow(0 8px 15px rgba(0, 0, 0, 0.4));
+}
+
+.envelope-hint {
+    margin-top: 15px;
+
+    font-size: 15px;
+    font-style: italic;
+
+    color: #B18A62;
+}
+
+.invitation-letter {
+    padding-top: 15px;
+
+    font-size: 16px;
+    line-height: 1.7;
+
+    color: #E8D5C5;
+
+    animation: itemAppear 0.7s ease both;
+}
+
+.invitation-letter p {
+    margin: 12px 0;
+}
+
+.invitation-letter h2 {
+    margin: 20px 0 10px;
+
+    font-size: 32px;
+    font-weight: normal;
+    font-style: italic;
+
+    color: #B18A62;
+}
+
+.wishlist-button,
+.letter-close {
+    display: inline-block;
+
+    margin-top: 18px;
+    padding: 11px 20px;
+
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+
+    color: #170B0A;
+    background: #B18A62;
+
+    border: 1px solid #80543B;
+    border-radius: 25px;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.wishlist-button:hover,
+.letter-close:hover {
+    background: #E8D5C5;
+    transform: translateY(-2px);
+}
+
+.letter-close {
+    display: block;
+    margin: 18px auto 0;
+}
+
+
+/* =====================================
+   BIRTHDAY COUNTDOWN
+===================================== */
+
+.birthday-countdown {
+    padding: 35px 10px 25px;
+    text-align: center;
+
+    animation: itemAppear 0.8s ease both;
+}
+
+.birthday-countdown h2 {
+    margin-bottom: 25px;
+
+    font-size: clamp(25px, 5vw, 38px);
+    font-weight: normal;
+    font-style: italic;
+
+    color: #B18A62;
+}
+
+.countdown-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.countdown-item {
+    min-width: 85px;
+    padding: 15px 10px;
+
+    background: rgba(177, 138, 98, 0.10);
+    border: 1px solid rgba(177, 138, 98, 0.35);
+    border-radius: 15px;
+}
+
+.countdown-item span {
+    display: block;
+
+    font-size: 32px;
+    color: #E8D5C5;
+}
+
+.countdown-item p {
+    margin-top: 5px;
+
+    font-size: 13px;
+    color: #B18A62;
+}
+
+.countdown-wishlist {
+    display: table;
+    margin: 25px auto 0;
+}
+
+
+/* =====================================
+   HIDDEN ELEMENTS
+===================================== */
+
+.invitation-letter[hidden],
+.birthday-countdown[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================
+   PHONE SETTINGS
+===================================== */
+
+@media (max-width: 480px) {
+
+    .invitation-popup {
+        padding: 28px 18px;
+    }
+
+    .invitation-title {
+        font-size: 24px;
+    }
+
+    .invitation-letter {
+        font-size: 14px;
+    }
+
+    .countdown-grid {
+        gap: 8px;
+    }
+
+    .countdown-item {
+        min-width: 65px;
+        padding: 12px 7px;
+    }
+
+    .countdown-item span {
+        font-size: 25px;
+    }
+
+}

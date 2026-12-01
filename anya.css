@@ -1,0 +1,993 @@
+
+/* =====================================
+   GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #241A16;
+    font-family: Georgia, serif;
+    color: #F2E8D8;
+}
+
+
+/* =====================================
+   MAIN PAGE
+===================================== */
+
+.anya-page {
+    width: min(1100px, 92%);
+    min-height: 90vh;
+    margin: 5vh auto;
+    padding: 30px 55px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #987052 0%,
+            #493126 48%,
+            #241A16 100%
+        );
+
+    border: 1px solid rgba(213, 189, 162, 0.3);
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: 0 0 35px rgba(0, 0, 0, 0.45);
+
+    animation: pageAppear 1s ease;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.anya-header {
+    text-align: center;
+    padding: 10px 0 35px;
+}
+
+.header-title {
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #D5BDA2;
+}
+
+.header-subtitle {
+    margin-top: 8px;
+    font-size: 12px;
+    font-style: italic;
+    color: #F2E8D8;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.anya-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+    position: relative;
+    overflow: visible;
+}
+
+
+/* =====================================
+   IMAGES - GENERAL SETTINGS
+===================================== */
+
+.character {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    position: absolute;
+    z-index: 1;
+
+    --image-width: 100%;
+    --image-x: 0px;
+    --image-y: 0px;
+}
+
+.character img {
+    display: block;
+
+    width: var(--image-width);
+    max-width: 620px;
+    height: auto;
+
+    object-fit: contain;
+
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.5));
+
+    transform: translate(
+        var(--image-x),
+        var(--image-y)
+    );
+
+    transition: transform 0.3s ease;
+}
+
+
+/* =====================================
+   CENTRAL TEXT
+===================================== */
+
+.welcome-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    text-align: center;
+
+    padding: 35px 10px 40px;
+}
+
+.welcome-small {
+    font-size: clamp(24px, 4vw, 38px);
+    font-style: italic;
+    letter-spacing: 2px;
+    color: #D5BDA2;
+
+    margin-bottom: 5px;
+}
+
+.welcome-content h1 {
+    font-size: clamp(42px, 8vw, 88px);
+    font-weight: normal;
+    font-style: italic;
+
+    color: #F2E8D8;
+    line-height: 1.15;
+
+    text-shadow: 0 0 12px rgba(197, 169, 141, 0.35);
+}
+
+.title-line {
+    width: 130px;
+    height: 1px;
+
+    margin: 22px auto;
+
+    background-color: #D5BDA2;
+}
+
+.welcome-description {
+    font-size: clamp(14px, 2.5vw, 21px);
+    font-style: italic;
+    letter-spacing: 2px;
+
+    color: #F2E8D8;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.anya-footer {
+    text-align: center;
+    padding: 25px 10px 10px;
+}
+
+.anya-footer p {
+    font-size: 17px;
+    font-style: italic;
+    letter-spacing: 1px;
+    color: #D5BDA2;
+}
+
+
+/* =====================================
+   PAGE ANIMATION
+===================================== */
+
+@keyframes pageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   PHONE SETTINGS
+===================================== */
+
+body[data-device="phone"] .anya-page {
+    width: min(390px, 100%);
+    min-height: 100vh;
+
+    margin: 0 auto;
+    padding: 22px 18px;
+
+    border-radius: 0;
+    border: none;
+}
+
+body[data-device="phone"] .anya-header {
+    padding: 15px 0 25px;
+}
+
+body[data-device="phone"] .header-title {
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+body[data-device="phone"] .header-subtitle {
+    font-size: 11px;
+}
+
+body[data-device="phone"] .welcome-content {
+    padding: 30px 0 35px;
+}
+
+body[data-device="phone"] .welcome-small {
+    font-size: 27px;
+}
+
+body[data-device="phone"] .welcome-content h1 {
+    font-size: clamp(39px, 10vw, 62px);
+}
+
+body[data-device="phone"] .title-line {
+    margin: 17px auto;
+    width: 95px;
+}
+
+body[data-device="phone"] .welcome-description {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+body[data-device="phone"] .anya-footer {
+    padding-top: 20px;
+}
+
+
+/* =====================================
+   TABLET SETTINGS
+===================================== */
+
+body[data-device="tablet"] .anya-page {
+    width: min(768px, 96%);
+    min-height: 90vh;
+
+    margin: 3vh auto;
+    padding: 30px 40px;
+}
+
+
+/* =====================================
+   LAPTOP SETTINGS
+===================================== */
+
+body[data-device="laptop"] .anya-page {
+    width: min(1100px, 92%);
+    min-height: 90vh;
+
+    margin: 5vh auto;
+    padding: 30px 55px;
+}
+
+
+/* =====================================
+   IMAGE POSITION - PHONE
+===================================== */
+
+/* MAIN IMAGE */
+
+body[data-device="phone"] .character-main {
+    --image-width: 65%;
+    --image-x: -40px;
+    --image-y: 158px;
+
+    top: var(--image-y);
+    left: var(--image-x);
+}
+
+/* LEFT DECORATION */
+
+body[data-device="phone"] .character-left {
+    --image-width: 40%;
+    --image-x: -22px;
+    --image-y: px;
+
+    bottom: 193px;
+    left: -99px;
+}
+
+/* RIGHT DECORATION */
+
+body[data-device="phone"] .character-right {
+    --image-width: 38%;
+    --image-x: 66px;
+    --image-y: -155px;
+
+    top: 330px;
+    right: -65px;
+}
+
+
+/* =====================================
+   IMAGE POSITION - TABLET
+===================================== */
+
+body[data-device="tablet"] .character-main {
+    --image-width: 37%;
+    --image-x: -122px;
+    --image-y: 90px;
+
+    top: var(--image-y);
+    left: var(--image-x);
+}
+
+body[data-device="tablet"] .character-left {
+    --image-width: 26%;
+    --image-x: 200px;
+    --image-y: 33px;
+
+    bottom: 222px;
+    left: -488px;
+}
+
+body[data-device="tablet"] .character-right {
+    --image-width: 26%;
+    --image-x: 211px;
+    --image-y: -122px;
+
+    top: 330px;
+    right: -100px;
+}
+
+
+/* =====================================
+   IMAGE POSITION - LAPTOP
+===================================== */
+
+body[data-device="laptop"] .character-main {
+    --image-width: 33%;
+    --image-x: -199px;
+    --image-y: 55px;
+
+    top: var(--image-y);
+    left: var(--image-x);
+}
+
+body[data-device="laptop"] .character-left {
+    --image-width: 19%;
+    --image-x: -55px;
+    --image-y: 169px;
+
+    bottom: 300px;
+    left: -233px;
+}
+
+body[data-device="laptop"] .character-right {
+    --image-width: 20%;
+    --image-x: 310px;
+    --image-y: -177px;
+
+    top: 340px;
+    right: -150px;
+}
+
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+
+/* =====================================
+   PHONE - IMAGE LAYER FIX
+===================================== */
+
+body[data-device="phone"] .character-main {
+    z-index: 0 !important;
+}
+
+body[data-device="phone"] .welcome-content {
+    position: relative;
+    z-index: 5 !important;
+}
+
+body[data-device="phone"] .anya-footer {
+    position: relative;
+    z-index: 5 !important;
+}
+
+
+/* =====================================
+   SIDE DECORATIONS
+===================================== */
+
+.side-decor {
+    position: fixed;
+    top: 12%;
+    bottom: 12%;
+    width: 65px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+    pointer-events: none;
+    z-index: 0;
+}
+
+.left-side-decor {
+    left: 12px;
+}
+
+.right-side-decor {
+    right: 12px;
+}
+
+.side-decor span {
+    display: block;
+    font-size: 23px;
+    opacity: 0.75;
+    color: #D5BDA2;
+
+    animation: sideSparkle 3s ease-in-out infinite;
+}
+
+.side-decor span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.side-decor span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+.side-decor span:nth-child(4) {
+    animation-delay: 1.5s;
+}
+
+.side-decor span:nth-child(5) {
+    animation-delay: 2s;
+}
+
+@keyframes sideSparkle {
+    0%, 100% {
+        opacity: 0.4;
+        transform: translateY(0) scale(0.9);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-7px) scale(1.12);
+    }
+}
+
+
+/* =====================================
+   ELEMENT APPEARANCE
+===================================== */
+
+@keyframes itemAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.welcome-content {
+    animation: itemAppear 0.9s ease-out both;
+}
+
+.anya-header,
+.anya-footer {
+    animation: itemAppear 1s ease-out both;
+}
+
+
+/* =====================================
+   IMAGE APPEARANCE
+===================================== */
+
+@keyframes characterAppear {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* =====================================
+   ANYA'S IMAGE ANIMATIONS
+===================================== */
+
+/* MAIN IMAGE */
+
+.character-main img {
+    animation:
+        characterAppear 1.2s ease-out both,
+        anyaMain 5s ease-in-out 1.2s infinite;
+}
+
+@keyframes anyaMain {
+    0%, 100% { rotate: 0deg; }
+    50% { rotate: 2deg; }
+}
+
+
+/* LEFT DECORATION */
+
+.character-left img {
+    animation:
+        characterAppear 1.2s ease-out both,
+        anyaLeft 5.5s ease-in-out 1.2s infinite;
+}
+
+@keyframes anyaLeft {
+    0%, 100% { rotate: 0deg; }
+    50% { rotate: -2deg; }
+}
+
+
+/* RIGHT DECORATION */
+
+.character-right img {
+    animation:
+        characterAppear 1.2s ease-out both,
+        anyaRight 6s ease-in-out 1.2s infinite;
+}
+
+@keyframes anyaRight {
+    0%, 100% { rotate: 0deg; }
+    50% { rotate: 2deg; }
+}
+
+
+/* =================================
+   PERSONAL INVITATION
+================================= */
+
+.invitation-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(15, 9, 7, 0.88);
+    backdrop-filter: blur(8px);
+
+    animation: overlayAppear 0.7s ease both;
+}
+
+.invitation-popup {
+    width: min(480px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse at top,
+            #76533E,
+            #493126 65%,
+            #241A16
+        );
+
+    border: 1px solid rgba(213, 189, 162, 0.5);
+    border-radius: 22px;
+
+    box-shadow: 0 15px 60px rgba(0, 0, 0, 0.5);
+
+    animation: popupAppear 0.8s ease both;
+}
+
+.invitation-small,
+.letter-small {
+    color: #D5BDA2;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.invitation-heading {
+    margin-top: 12px;
+    color: #F2E8D8;
+    font-size: 32px;
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* ENVELOPE */
+
+.envelope-button {
+    display: block;
+    margin: 35px auto 20px;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.envelope {
+    position: relative;
+    display: block;
+
+    width: 210px;
+    height: 140px;
+
+    transition: transform 0.3s ease;
+}
+
+.envelope-button:hover .envelope {
+    transform: translateY(-5px);
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+
+    background: #D5BDA2;
+    border-radius: 5px;
+    z-index: 1;
+}
+
+.envelope-letter {
+    position: absolute;
+    left: 15px;
+    bottom: 5px;
+
+    width: 180px;
+    height: 115px;
+
+    background: #F2E8D8;
+    border-radius: 4px;
+    z-index: 2;
+
+    transition: transform 0.8s ease;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+
+    background: #987052;
+    clip-path: polygon(0 0, 50% 60%, 100% 0, 100% 100%, 0 100%);
+
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+
+    background: #B18A62;
+    clip-path: polygon(0 0, 100% 0, 50% 65%);
+
+    transform-origin: top;
+    transition: transform 0.7s ease;
+
+    z-index: 4;
+}
+
+.envelope-seal {
+    position: absolute;
+    top: 55px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    color: #F2E8D8;
+    font-size: 28px;
+    z-index: 5;
+
+    transition: opacity 0.3s ease;
+}
+
+.envelope-hint {
+    color: #D5BDA2;
+    font-style: italic;
+    font-size: 15px;
+}
+
+/* OPEN ENVELOPE */
+
+.invitation-popup.open .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.invitation-popup.open .envelope-letter {
+    transform: translateY(-45px);
+}
+
+.invitation-popup.open .envelope-seal {
+    opacity: 0;
+}
+
+/* LETTER */
+
+.invitation-letter {
+    margin-top: 35px;
+    padding: 25px 20px;
+
+    background: #F2E8D8;
+    color: #493126;
+
+    border-radius: 8px;
+
+    animation: letterAppear 0.8s ease both;
+}
+
+.invitation-letter[hidden] {
+    display: none;
+}
+
+.invitation-letter h2 {
+    margin: 15px 0;
+    font-size: 32px;
+    font-style: italic;
+    font-weight: normal;
+}
+
+.invitation-letter p {
+    margin: 12px 0;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.invitation-letter .letter-small {
+    color: #987052;
+    font-size: 11px;
+}
+
+.invitation-letter .letter-date {
+    margin: 20px 0;
+    font-size: 25px;
+    font-style: italic;
+    color: #80543B;
+}
+
+.letter-close {
+    margin-top: 15px;
+    padding: 12px 22px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #76533E;
+    color: #F2E8D8;
+
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.letter-close:hover {
+    background: #987052;
+    transform: translateY(-3px);
+}
+
+/* COUNTDOWN */
+
+.birthday-countdown {
+    position: relative;
+    z-index: 5;
+
+    text-align: center;
+    padding: 35px 10px;
+    animation: letterAppear 0.8s ease both;
+}
+
+.birthday-countdown[hidden] {
+    display: none;
+}
+
+.countdown-title {
+    color: #D5BDA2;
+    font-size: 27px;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.countdown-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.countdown-item {
+    width: 85px;
+    padding: 13px 5px;
+
+    background: rgba(213, 189, 162, 0.12);
+    border: 1px solid rgba(213, 189, 162, 0.35);
+    border-radius: 12px;
+}
+
+.countdown-item span {
+    display: block;
+    font-size: 30px;
+    color: #F2E8D8;
+}
+
+.countdown-item small {
+    color: #D5BDA2;
+    font-size: 13px;
+}
+
+/* ANIMATIONS */
+
+@keyframes overlayAppear {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes popupAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes letterAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PHONE */
+
+body[data-device="phone"] .invitation-popup {
+    padding: 30px 18px;
+}
+
+body[data-device="phone"] .invitation-heading {
+    font-size: 27px;
+}
+
+body[data-device="phone"] .envelope {
+    transform: scale(0.9);
+}
+
+body[data-device="phone"] .countdown-item {
+    width: 68px;
+}
+
+body[data-device="phone"] .countdown-item span {
+    font-size: 25px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .invitation-overlay,
+    .invitation-popup,
+    .invitation-letter {
+        animation: none;
+    }
+
+    .envelope,
+    .envelope-flap,
+    .envelope-letter {
+        transition: none;
+    }
+}
+
+/* ENVELOPE IMAGE */
+
+.envelope-image-button {
+    display: block;
+    width: 230px;
+    max-width: 70%;
+    margin: 25px auto 10px;
+
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    animation: envelopeFloat 4s ease-in-out infinite;
+
+    transition: transform 0.3s ease;
+}
+
+.envelope-image-button img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 15px rgba(0, 0, 0, 0.25));
+}
+
+.envelope-image-button:hover {
+    transform: scale(1.07);
+}
+
+.envelope-image-button:active {
+    transform: scale(0.96);
+}
+
+@keyframes envelopeFloat {
+    0%, 100% {
+        rotate: -2deg;
+    }
+
+    50% {
+        rotate: 2deg;
+    }
+}
+
+.envelope-hint {
+    color: #D5BDA2;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.wishlist-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+
+    background: #76533E;
+    color: #F2E8D8;
+
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 12px;
+
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.wishlist-button:hover {
+    background: #493126;
+    transform: translateY(-3px);
+}
